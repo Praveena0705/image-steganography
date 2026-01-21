@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Steganography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Image Steganography</h1>
+    <p class="subtitle">
+        Hide and Reveal a Character using Grayscale Image
+    </p>
+
+    <!-- Image Upload -->
+    <div class="section">
+        <label>Select Image (128 × 128):</label>
+        <input type="file" id="imageInput" accept="image/*">
+    </div>
+
+    <!-- Image Display -->
+    <div class="section center">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <!-- Character Input -->
+    <div class="section">
+        <label>Enter Character to Hide:</label>
+        <input type="text" id="charInput" maxlength="1" placeholder="A">
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button id="hideBtn">Hide Character</button>
+        <button id="revealBtn">Reveal & Speak</button>
+    </div>
+
+    <!-- Output -->
+    <div class="output">
+        Hidden Character: <span id="outputChar">-</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
